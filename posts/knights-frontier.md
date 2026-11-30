@@ -1,6 +1,6 @@
 ---
 title: "나이츠프론티어 활동 계획"
-category: "Paper/Conference"
+category: "Development"
 date: "2026-11-28"
 ---
 
