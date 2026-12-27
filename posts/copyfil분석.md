@@ -1,5 +1,6 @@
 ---
 title: "COPY FAIL 분석"
+category: "Technical Notes"
 date: "2026-12-27"
 ---
 
